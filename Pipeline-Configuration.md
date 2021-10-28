@@ -58,7 +58,7 @@ options: [
       categoryKey: "config.my_pipeline.category.my_config_category",
       elements: {
         do_the_thing: {
-          default: "true",
+          default: true,
           nameKey: "config.my_pipeline.name.do_the_thing",
           descriptionKey: "config.my_pipeline.help.do_the_thing"
         }
